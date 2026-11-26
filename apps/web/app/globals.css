@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+/* Huskies Reconnect design tokens: Northeastern red, warm neutrals, ink. */
+@theme inline {
+  --color-husky: #c8102e;
+  --color-husky-deep: #a30d25;
+  --color-husky-ink: #8e0b21;
+  --color-blush: #fbe9ec;
+  --color-ink: #1a1a1a;
+  --color-muted: #5f5a55;
+  --color-line: #e7e2dd;
+  --color-field: #cfc8c1;
+  --color-cream: #faf8f6;
+  --color-sand: #f3efeb;
+  --color-stone: #efebe7;
+
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-display: var(--font-space-grotesk), var(--font-inter), system-ui, sans-serif;
+}
+
+body {
+  background: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-husky);
+  outline-offset: 2px;
+}
